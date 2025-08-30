@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>HappyData — Explore Happiness & Indicators</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <h1>HappyData</h1>
+    <p>Explore happiness vs development indicators</p>
+  </header>
+
+  <main>
+    <section class="controls">
+      <label for="countrySelect">Country:</label>
+      <select id="countrySelect"></select>
+
+      <label for="indicatorSelect">Indicator:</label>
+      <select id="indicatorSelect">
+        <option value="NY.GDP.PCAP.CD">GDP per capita (NY.GDP.PCAP.CD)</option>
+        <option value="SP.DYN.LE00.IN">Life expectancy (SP.DYN.LE00.IN)</option>
+        <option value="SI.POV.DDAY">Poverty indicator (SI.POV.DDAY)</option>
+      </select>
+
+      <label for="fromYear">From:</label>
+      <input id="fromYear" type="number" value="2005" />
+
+      <label for="toYear">To:</label>
+      <input id="toYear" type="number" value="2023" />
+
+      <button id="btnTrend">Show Country Indicator Trend</button>
+      <button id="btnCompare">Compare Indicator vs Happiness</button>
+    </section>
+
+    <section class="charts">
+      <div class="chart-card">
+        <h3 id="chartTitle">Chart</h3>
+        <canvas id="mainChart"></canvas>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <small>HappyData — Demo</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
